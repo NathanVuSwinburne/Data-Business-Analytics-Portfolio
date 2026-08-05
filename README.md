@@ -149,7 +149,7 @@ Two report visuals are not supported by the public Power BI web version and are 
 
 ## What I Learned
 
-* Data modelling decisions (star vs snowflake schema) have a significant impact on DAX performance and filter propagation — getting the model right before writing measures saves substantial rework
+* Data modelling decisions (star vs snowflake schema) have a significant impact on DAX performance and filter propagation; getting the model right before writing measures saves substantial rework
 * Power Query transformations should be documented step-by-step; unnamed applied steps make pipelines impossible to audit or hand over
-* Dashboard layout is an analytical choice, not just a design one — where you place a slicer determines which questions users can answer without help
+* Dashboard layout is an analytical choice, not just a design one; where you place a slicer determines which questions users can answer without help
 * Correlating KPIs across business functions (e.g. service SLA breach → next-quarter satisfaction) requires careful date alignment and is easy to get wrong with naive joins
